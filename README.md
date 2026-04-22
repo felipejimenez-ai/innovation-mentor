@@ -27,35 +27,26 @@ This isn't generic advice. It's structured methodology from 4 foundational books
 npx skills add https://github.com/felipejimenez-ai/innovation-mentor.git
 ```
 
-### With specific agent (if auto-detect fails)
+### With specific agent (optional)
 
 ```bash
 npx skills add https://github.com/felipejimenez-ai/innovation-mentor.git -a <agent>
 ```
 
-Valid agents: opencode, cursor, windsurf, claude-code, codex, and 40+ more.
-
-### Claude Code (alternative)
-
-```bash
-claude plugin marketplace add https://github.com/felipejimenez-ai/innovation-mentor.git
-```
+Valid agents: amp, antigravity, augment, bob, claude-code, openclaw, cline, codebuddy, codex, command-code, continue, cortex, crush, cursor, deepagents, droid, firebender, gemini-cli, github-copilot, goose, junie, iflow-cli, kilo, kimi-cli, kiro-cli, kode, mcpjam, mistral-vibe, mux, opencode, openhands, pi, qoder, qwen-code, replit, roo, trae, trae-cn, warp, windsurf, zencoder, neovate, pochi, adal, universal
 
 ### Manual
 Copy `skills/` folder to your AI config.
 
-## How the Router Works
+## How It Works
 
-```
-You: "I have an idea"
-Router: "Who is your customer?"
+The **Router** is the main skill (SKILL.md) that auto-activates when you mention startup-related topics. It's not a separate agent — it's built into the skill's trigger system.
 
-You: "How do I test this?"
-Router: "What's your biggest assumption?"
+- "I have an idea" → "Who is your customer?"
+- "How do I test this?" → "What's your biggest assumption?"
+- "I'm stuck" → activates discovery skills
 
-You: "I'm stuck"
-Router: activates discovery-dna skill
-```
+You don't pick skills — the skill auto-detects what you need.
 
 ## The 4 Skills
 
