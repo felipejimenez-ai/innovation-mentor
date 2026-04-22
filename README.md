@@ -1,23 +1,23 @@
 # Innovation Mentor
 
-Your AI-powered entrepreneurship mentor — built on 4 foundational books.
+Your AI-powered entrepreneurship mentor — built on research from Harvard, Stanford, and top business schools.
 
 ## What Is It?
 
 An installable AI skill with a **Router** that auto-selects the right question based on your answer.
 
 - You don't select skills — the Router knows which one to use
-- Based on 4 books that define how top startups are built
-- Same framework taught at Harvard, Stanford, top business schools
+- Built on 4 foundational books from Harvard Business School and Stanford's Technology Ventures Program
+- Same framework taught at top entrepreneurship programs worldwide
 
 ## The Research (What Makes It Different)
 
-| Book | Concept |
-|------|---------|
-| **The Innovator's Dilemma** | Disruption or competition? |
-| **The Innovator's Solution** | Customer's real job (JTBD) |
-| **The Innovator's DNA** | 5 discovery skills |
-| **The Innovator's Method** | Test hypotheses |
+| Book | Institution | Concept |
+|------|-------------|---------|
+| **The Innovator's Dilemma** | Harvard | Disruption or competition? |
+| **The Innovator's Solution** | Harvard | Customer's real job (JTBD) |
+| **The Innovator's DNA** | Stanford | 5 discovery skills |
+| **The Innovator's Method** | Stanford | Test hypotheses |
 
 This isn't generic advice. It's structured methodology from 4 foundational books.
 
