@@ -4,33 +4,24 @@ Your AI-powered entrepreneurship mentor — built on 4 foundational books.
 
 ## What Is It?
 
-An installable AI skill that guides anyone through building a startup. It knows which question to ask you next based on where you are in your journey.
+An installable AI skill with a **Router** that auto-selects the right question based on your answer.
 
-**The Router:** You don't select skills — it auto-selects the right one for you.
+- You don't select skills — the Router knows which one to use
+- Based on 4 books that define how top startups are built
+- Same framework taught at Harvard, Stanford, top business schools
 
-## The Difference
-
-| Typical AI | Innovation Mentor |
-|-----------|------------------|
-| Generic advice | Framework-backed |
-| "Follow your passion" | Jobs-to-be-Done questions |
-| "Build something great" | Specific experiments |
-| You choose what to ask | Router knows what to ask |
-
-## Core Framework
-
-Based on 4 books that define how top startups are built:
+## The Research (What Makes It Different)
 
 | Book | Concept |
 |------|---------|
-| **The Innovator's Dilemma** | Understand if you disrupt incumbents |
-| **The Innovator's Solution** | Define your customer's real job |
-| **The Innovator's DNA** | Practice 5 discovery skills |
-| **The Innovator's Method** | Test hypotheses with experiments |
+| **The Innovator's Dilemma** | Disruption or competition? |
+| **The Innovator's Solution** | Customer's real job (JTBD) |
+| **The Innovator's DNA** | 5 discovery skills |
+| **The Innovator's Method** | Test hypotheses |
 
-This is the same framework taught at Harvard, Stanford, and top business schools. Now it's in your AI.
+This isn't generic advice. It's structured methodology from 4 foundational books.
 
-## Installation (Pick One)
+## Installation
 
 ### OpenCode
 ```bash
@@ -48,9 +39,9 @@ npx skills add your-repo/innovation-mentor -a cursor
 ```
 
 ### Manual
-Copy `skills/` folder to your AI's configuration folder.
+Copy `skills/` folder to your AI config.
 
-## How It Works
+## How the Router Works
 
 ```
 You: "I have an idea"
@@ -60,29 +51,27 @@ You: "How do I test this?"
 Router: "What's your biggest assumption?"
 
 You: "I'm stuck"
-Router: "Let's practice questioning."
+Router: activates discovery-dna skill
 ```
-
-The Router auto-selects between 4 skills based on your answer.
 
 ## The 4 Skills
 
-- **frame-jtbd** → Customer discovery (Jobs-to-be-Done)
-- **validate-method** → Run experiments
+- **frame-jtbd** → Customer + job-to-be-done
+- **validate-method** → Experiments + hypotheses
 - **discover-problem** → Disruption assessment
-- **discovery-dna** → Idea generation
-
-## Quick Start (No Install)
-
-> Act as an Innovation Mentor. I'm working on a problem I want to solve. Guide me through the Innovator's Framework. Ask me one question at a time.
-
-Paste into any AI (ChatGPT, Claude, Perplexity) and start.
+- **discovery-dna** → Discovery skills practice
 
 ## Questions?
 
-**Does it work in Spanish?** Yes.
-**Is it free?** Yes — works with free AI plans.
-**No install needed?** Use the prompt above.
+- **Spanish?** Yes — responds in your language
+- **Free?** Yes
+- **No install?** See prompt below — but installation gives full potential
+
+## No Install?
+
+> Act as an Innovation Mentor. Apply the Innovator's Framework: define my customer's job-to-be-done, identify my biggest assumption, design an experiment to test it.
+
+Paste into any AI. (Installation recommended for full potential.)
 
 ## License
 
