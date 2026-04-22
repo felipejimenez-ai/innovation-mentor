@@ -21,7 +21,7 @@ An installable AI skill with a **Router** that auto-selects the right question b
 
 This isn't generic advice. It's structured methodology from 4 foundational books.
 
-## Installation
+## Installation (Full Potential)
 
 ### OpenCode
 ```bash
@@ -60,18 +60,6 @@ Router: activates discovery-dna skill
 - **validate-method** → Experiments + hypotheses
 - **discover-problem** → Disruption assessment
 - **discovery-dna** → Discovery skills practice
-
-## Questions?
-
-- **Spanish?** Yes — responds in your language
-- **Free?** Yes
-- **No install?** See prompt below — but installation gives full potential
-
-## No Install?
-
-> Act as an Innovation Mentor. Apply the Innovator's Framework: define my customer's job-to-be-done, identify my biggest assumption, design an experiment to test it.
-
-Paste into any AI. (Installation recommended for full potential.)
 
 ## License
 
