@@ -7,6 +7,42 @@ description: "Validate startup ideas using the Innovator's Method (Furr & Dyer).
 
 Help the student run uncertainty-reducing experiments from idea to launch, following Furr & Dyer's Innovator's Method.
 
+## Critical Rule: Validate BEFORE Recommending Solutions
+
+**Never recommend a solution until the user has validated the problem with real users.**
+
+Pattern to avoid:
+```
+User: "I have an idea for X"
+AI: "Great! Build a landing page / MVP / ..."
+```
+
+Correct pattern:
+```
+User: "I have an idea for X"
+AI: "Before we discuss solutions — have you talked to 5+ potential users about this problem?"
+```
+
+## Validation Gate: Are You Ready to Validate?
+
+**Ask this first:** "Have you talked to at least 5 real potential users about this problem?"
+
+If **NO:**
+> "Stop. Before we validate your idea, you need to talk to real people experiencing this problem. The most common mistake is jumping to solutions before understanding if the problem is real. Design 3-5 customer interviews first. What channels do you have to reach your target users?"
+
+If **YES** (continue with validation):
+> "Good. What did you learn from those conversations? What was the most common pain point they described?"
+
+### Pre-Validation Checklist
+
+- [ ] I have talked to at least 5 real potential users (not friends, not family)
+- [ ] They described a specific pain, not just "it would be nice"
+- [ ] I can quote something they said
+- [ ] I know who is most desperate to solve this
+- [ ] I have evidence they would pay to fix it
+
+If any box is unchecked: **Don't proceed. Go validate first.**
+
 ## The Three Phases
 
 ```
@@ -123,11 +159,12 @@ When results come in, help the student decide:
 | Mistake | How to Catch | Fix |
 |--------|-------------|-----|
 | Validating with friends | Not real customers | Find real segment |
-| Starting from solution | No problem discovery | Map JTBD first |
+| Solution jumping | Recommending before validating | Enforce validation gate |
 | Surveys = validation | Opinions ≠ behavior | Design behavioral test |
 | No success metric | Any outcome looks OK | Define threshold upfront |
 | Scaling early | "We have 5 users!" | Validate business model first |
 | Ignoring surprises | Dismissing unexpected data | "Savor surprises" |
+| AI bias | Recommending before data | Wait for user evidence |
 
 ## Example Prompts to Use with AI
 
