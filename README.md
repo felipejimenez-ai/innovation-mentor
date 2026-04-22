@@ -1,23 +1,23 @@
 # Innovation Mentor
 
-Your AI-powered entrepreneurship mentor — built on research from Harvard, Stanford, BYU, and INSEAD.
+Your AI-powered entrepreneurship mentor — built on Harvard, Stanford, MIT Sloan, INSEAD, Brigham Young University, Deloitte Research, and Marriott School.
 
 ## What Is It?
 
 An installable AI skill with a **Router** that auto-selects the right question based on your answer.
 
 - You don't select skills — the Router knows which one to use
-- Built on 4 foundational books from top entrepreneurship programs worldwide
-- Same framework taught at Harvard, Stanford, MIT, and INSEAD
+- Based on 4 books that define how top startups are built
+- Same framework taught at Harvard, Stanford, top business schools
 
 ## The Research (What Makes It Different)
 
-| Book | Authors | Institution(s) | Concept |
-|------|--------|----------------|---------|
-| **The Innovator's Dilemma** | Clayton M. Christensen | Harvard Business School | Disruption vs. competition? |
-| **The Innovator's Solution** | Christensen & Raynor | Harvard Business School + Deloitte Research | Customer's real job (JTBD) |
-| **The Innovator's DNA** | Dyer, Gregersen & Christensen | BYU + MIT Sloan + Harvard | 5 discovery skills |
-| **The Innovator's Method** | Nathan Furr & Jeff Dyer | INSEAD + BYU Marriott School | Test hypotheses |
+| Book                     | Authors                                          | Institutions                                           |
+|--------------------------|--------------------------------------------------|--------------------------------------------------------|
+| **The Innovator's Dilemma**  | Clayton M. Christensen                           | Harvard Business School                                |
+| **The Innovator's Solution** | Clayton M. Christensen; Michael E. Raynor        | Harvard Business School; Deloitte Research             |
+| **The Innovator's DNA**      | Jeff Dyer; Hal Gregersen; Clayton M. Christensen | Brigham Young University; MIT Sloan; Harvard Business School |
+| **The Innovator's Method**   | Nathan Furr; Jeff Dyer                           | INSEAD; Brigham Young University Marriott School       |
 
 This isn't generic advice. It's structured methodology from 4 foundational books.
 
