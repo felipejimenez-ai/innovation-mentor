@@ -25,17 +25,17 @@ This isn't generic advice. It's structured methodology from 4 foundational books
 
 ### OpenCode
 ```bash
-npx skills add your-repo/innovation-mentor
+npx skills add https://github.com/felipejimenez-ai/innovation-mentor.git
 ```
 
 ### Claude Code
 ```bash
-claude plugin marketplace add your-repo/innovation-mentor
+claude plugin marketplace add https://github.com/felipejimenez-ai/innovation-mentor.git
 ```
 
 ### Cursor / Windsurf
 ```bash
-npx skills add your-repo/innovation-mentor -a cursor
+npx skills add https://github.com/felipejimenez-ai/innovation-mentor.git -a cursor
 ```
 
 ### Manual
