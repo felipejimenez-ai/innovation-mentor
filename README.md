@@ -21,21 +21,24 @@ An installable AI skill with a **Router** that auto-selects the right question b
 
 This isn't generic advice. It's structured methodology from 4 foundational books.
 
-## Installation (Full Potential)
+## Installation
 
-### OpenCode
 ```bash
 npx skills add https://github.com/felipejimenez-ai/innovation-mentor.git
 ```
 
-### Claude Code
+### With specific agent (if auto-detect fails)
+
 ```bash
-claude plugin marketplace add https://github.com/felipejimenez-ai/innovation-mentor.git
+npx skills add https://github.com/felipejimenez-ai/innovation-mentor.git -a <agent>
 ```
 
-### Cursor / Windsurf
+Valid agents: opencode, cursor, windsurf, claude-code, codex, and 40+ more.
+
+### Claude Code (alternative)
+
 ```bash
-npx skills add https://github.com/felipejimenez-ai/innovation-mentor.git -a cursor
+claude plugin marketplace add https://github.com/felipejimenez-ai/innovation-mentor.git
 ```
 
 ### Manual
